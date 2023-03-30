@@ -1,3 +1,9 @@
-Welcome to the Message Silo wiki!
+[[https://www.message-silo.dev/assets/images/logo/logo-wide.png]]
 
-**Docs coming soon...**
+1. <a href="#what">What Is Message Silo?</a>
+1. <a href="#purpose">What Is Message Silo For?</a>
+1. <a href="#problem">What Problem Does Message Silo Solve?</a>
+
+
+
+
