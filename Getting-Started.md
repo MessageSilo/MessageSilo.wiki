@@ -8,9 +8,9 @@ Message Silo comes with a dedicated CLI tool called `siloctl`.
 
 | OS | Link|
 | --- | --- |
-| Windows| [Download](/guides/content/editing-an-existing-page) |
-| Linux | [Download](/guides/content/editing-an-existing-page) |
-| MacOS| [Download](/guides/content/editing-an-existing-page) |
+| Windows| [Download](TODO) |
+| Linux | [Download](TODO) |
+| MacOS| [Download](TODO) |
 
 2. Add the folder where `siloctl` downloaded into the  PATH environment variable.
 
