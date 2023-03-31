@@ -8,6 +8,8 @@
 
 ## What Is Message Silo?
 
+Message Silo is an open-source platform for Developers and DevOps to auto-correct your dead-lettered messages and make integration simpler for event-driven systems.
+
 <a name="purpose" />
 
 ## What Is Message Silo For?
