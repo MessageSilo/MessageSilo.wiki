@@ -1,9 +1,5 @@
 <img height=300 src="https://www.message-silo.dev/assets/images/logo/logo-wide.png"></img>
 
-1. <a href="#what">What Is Message Silo?</a>
-1. <a href="#purpose">What Is Message Silo For?</a>
-1. <a href="#problem">What Problem Does Message Silo Solve?</a>
-
 <a name="what" />
 
 ## What Is Message Silo?
