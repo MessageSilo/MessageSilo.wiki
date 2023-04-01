@@ -1,4 +1,4 @@
-<img height=300 src="https://www.message-silo.dev/assets/images/logo/logo-wide.png"></img>
+<img height=200 src="https://www.message-silo.dev/assets/images/logo/logo-wide.png"></img>
 
 <a name="what" />
 
