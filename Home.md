@@ -19,9 +19,3 @@ Message Silo is designed to do the following:
 - Facilitates integration between systems using different message broker solutions, without having to write code (just configuration!)
 
 - You can enrich your messages with custom logic and send them back to the original queue or another queue
-
-<a name="problem" />
-
-## What Problem Does Message Silo Solve?
-
-TODO
