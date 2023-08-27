@@ -4,7 +4,7 @@
 
 ## What Is Message Silo?
 
-Message Silo is an open-source platform for Developers and DevOps to auto-correct dead-lettered messages and make integration simpler for event-driven systems.
+Message Silo is an open-source tool for Developers and DevOps to fix or enrich messages with the power of AI, and make integration simpler for event-driven systems.
 
 Receive from and send messages to any of the most popular message broker solutions: Azure Service Bus, AWS SQS, RabbitMQ, etc.
 
